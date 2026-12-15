@@ -47,4 +47,9 @@
 2026-12-10 10:55:40 user=nihala ip=192.168.1.15 status=SUCCESS
 2026-12-10 10:58:55 user=arun ip=192.168.1.21 status=FAILED
 2026-12-10 11:00:10 user=admin ip=192.168.1.10 status=SUCCESS
-2026-12-10 11:02:20 user=meera ip=192.168.1.22 status=SUCCESS
+2026-12-10 11:00:10 user=meera ip=192.168.1.22 status=SUCCESS
+2026-12-10 11:05:00 user=admin ip=192.168.1.50 status=FAILED
+2026-12-10 11:05:20 user=admin ip=192.168.1.50 status=FAILED
+2026-12-10 11:05:40 user=rahul ip=192.168.1.50 status=FAILED
+2026-12-10 11:06:00 user=admin ip=192.168.1.50 status=FAILED
+2026-12-10 11:06:20 user=rahul ip=192.168.1.50 status=FAILED

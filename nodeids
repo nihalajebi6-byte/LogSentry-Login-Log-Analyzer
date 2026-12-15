@@ -1,0 +1,7 @@
+[
+  "test_logsentry.py::test_failed_status",
+  "test_logsentry.py::test_invalid_ip",
+  "test_logsentry.py::test_ip_format",
+  "test_logsentry.py::test_success_status",
+  "test_logsentry.py::test_username"
+]

@@ -34,3 +34,48 @@ Scanning or attacking systems you do not own or have written permission to test 
 
 ## Author
 Cybersecurity Student
+Week 2 – Repeated Failed Login Detection
+
+Features Added
+
+- Detects repeated failed login attempts.
+- Identifies suspicious IP addresses.
+- Detects potential brute-force attacks.
+- Monitors failed login attempts within a 2-minute time window.
+- Identifies suspicious username activity.
+
+Brute Force Detection
+
+Example Output:
+
+========== BRUTE FORCE DETECTION ==========
+
+ALERT! Suspicious IP: 192.168.1.50
+5 failures within 2 minutes
+
+Automated Testing
+
+Used Pytest to test the project functionality.
+
+- Successful login status – PASSED
+- Failed login status – PASSED
+- Valid IP format – PASSED
+- Invalid IP format – PASSED
+- Username validation – PASSED
+
+Test Result: 5 passed successfully.
+
+Additional Technologies
+
+- Pytest
+- Python Collections
+- datetime and timedelta
+
+Learning Outcomes
+
+- Repeated failed login detection.
+- Basic brute-force attack detection.
+- Authentication log monitoring.
+- Automated testing using Pytest.
+
+---

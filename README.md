@@ -128,11 +128,10 @@ The LogSentry dashboard provides:
 
 Dashboard Screenshot
 
-Add your actual Week 4 dashboard screenshot here.
+<img width="1906" height="898" alt="Screenshot 2026-12-16 155620" src="https://github.com/user-attachments/assets/600176f0-54da-4147-9277-4212952e2146" />
+<img width="1906" height="898" alt="Screenshot 2026-12-16 155620" src="https://github.com/user-attachments/assets/183f110f-f177-4c57-bf6d-72dd899e16ce" />
+<img width="823" height="748" alt="Screenshot 2026-12-16 155635" src="https://github.com/user-attachments/assets/85a0d651-d82b-41d1-a615-7b2a298692af" />
 
-Example:
-
-![LogSentry Dashboard](screenshots/dashboard.png)
 
 🚨 Alert Detection Logic
 

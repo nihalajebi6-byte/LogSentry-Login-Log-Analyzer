@@ -1,81 +1,149 @@
-# LogSentry - Login Log Analyzer
+LogSentry – Login Log Analyzer
 
-## About the Project
-LogSentry is a beginner-friendly Python cybersecurity project that analyzes authentication log files.
+About the Project
 
-It extracts timestamps, usernames, IP addresses, and login status using regular expressions.
+LogSentry is a Python-based cybersecurity project that analyzes authentication log files, detects suspicious login activities, and identifies potential brute-force attacks.
 
-## Features
-- Reads log files line by line.
-- Extracts username and IP address.
-- Identifies successful and failed logins.
-- Detects malformed log entries.
-- Generates a login summary report.
+This project was developed as part of my cybersecurity internship weekly tasks.
 
-## Technologies Used
-- Python 3.13
-- Regular Expressions
-- File Handling
-- argparse
+Features
 
-## Project Results
-- Total valid logs: 50
-- Successful logins: 31
-- Failed logins: 19
-- Malformed lines: 0
+Week 1 – Reading and Parsing Log Files
 
-## How to Run
-1. Install Python 3.
-2. Open the project folder in VS Code.
-3. Run: python Logsentry.py
+- Reads authentication log files line by line.
+- Extracts timestamps, usernames, IP addresses, and login status.
+- Identifies successful and failed login attempts.
+- Counts malformed log entries.
+- Displays a login activity summary.
 
-## Legal and Ethical Note
-Scanning or attacking systems you do not own or have written permission to test is illegal. This project uses only generated sample logs and fictional user information.
-
-## Author
-Cybersecurity Student
-Week 2 – Repeated Failed Login Detection
-
-Features Added
+Week 2 – Detecting Repeated Failed Logins
 
 - Detects repeated failed login attempts.
 - Identifies suspicious IP addresses.
-- Detects potential brute-force attacks.
-- Monitors failed login attempts within a 2-minute time window.
-- Identifies suspicious username activity.
+- Identifies usernames involved in repeated failures.
+- Uses a threshold of 5 failed attempts within 2 minutes.
+- Displays the top 5 IP addresses with failed login attempts.
 
-Brute Force Detection
+Week 3 – Real Log Formats and Alert Reports
 
-Example Output:
+- Supports custom authentication logs and Linux SSH authentication logs.
+- Uses "--format" to select the log parser.
+- Detects repeated failed login attempts by IP address and username.
+- Handles missing files, empty files, permission errors, and malformed entries.
+- Exports security alerts into CSV and JSON formats.
+- Displays a clean summary in the terminal.
 
-========== BRUTE FORCE DETECTION ==========
+Technologies Used
 
-ALERT! Suspicious IP: 192.168.1.50
-5 failures within 2 minutes
+- Python 3
+- Regular Expressions (re)
+- Argparse
+- CSV
+- JSON
+- Datetime
+- Collections
 
-Automated Testing
+Project Structure
 
-Used Pytest to test the project functionality.
+LogSentry/
+│
+├── Logsentry.py
+├── sample_auth.log
+├── sample_linux.log
+├── alerts.csv
+├── alerts.json
+├── README.md
+└── .gitignore
 
-- Successful login status – PASSED
-- Failed login status – PASSED
-- Valid IP format – PASSED
-- Invalid IP format – PASSED
-- Username validation – PASSED
+How to Run
 
-Test Result: 5 passed successfully.
+1. Clone the Repository
 
-Additional Technologies
+git clone https://github.com/nihalajebi6-byte/LogSentry-Login-Log-Analyzer.git
 
-- Pytest
-- Python Collections
-- datetime and timedelta
+2. Open the Project Folder
 
-Learning Outcomes
+cd LogSentry-Login-Log-Analyzer
 
-- Repeated failed login detection.
-- Basic brute-force attack detection.
-- Authentication log monitoring.
-- Automated testing using Pytest.
+3. Run Custom Log Analysis
+
+python Logsentry.py sample_auth.log --format custom
+
+4. Run Linux Log Analysis
+
+python Logsentry.py sample_linux.log --format linux
+
+Brute-Force Detection Rule
+
+LogSentry identifies suspicious activity when:
+
+- 5 or more failed login attempts occur.
+- Attempts happen within a 2-minute time window.
+- Detection is performed based on IP addresses and usernames.
+
+Alert Reports
+
+The project automatically generates:
+
+alerts.csv
+
+- Time
+- IP address
+- Username
+- Failed attempt count
+- Rule name
+
+alerts.json
+
+- Structured security alert information.
+- IP-based brute-force alerts.
+- Username-based brute-force alerts.
+
+Testing Results
+
+Custom Authentication Log
+
+Metric| Result
+Total log entries| 55
+Successful logins| 31
+Failed logins| 24
+Malformed lines| 0
+
+Linux Authentication Log
+
+Metric| Result
+Total log entries| 6
+Valid log entries| 6
+Successful logins| 1
+Failed logins| 5
+Malformed lines| 0
+IP-based alert| Detected
+Username-based alert| Detected
+
+Error Handling
+
+LogSentry handles:
+
+- Missing log files
+- Empty log files
+- Permission errors
+- Unreadable file encoding
+- Malformed log entries
+
+Ethical Considerations
+
+This project is developed for educational and cybersecurity learning purposes.
+
+Only authorized log files and fictional sample data are used for testing. Real usernames, IP addresses, passwords, and sensitive authentication information should never be exposed in public repositories.
+
+Author
+
+Nihala Jabin V.T.
+
+B.Tech Computer Science and Engineering – Cyber Security
+
+GitHub: https://github.com/nihalajebi6-byte/LogSentry-Login-Log-Analyzer
 
 ---
+
+LogSentry – Python-based Authentication Log Analysis and Brute-Force Detection Tool.

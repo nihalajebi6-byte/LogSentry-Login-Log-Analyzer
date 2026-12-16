@@ -1,0 +1,16 @@
+[
+    {
+        "time": "2026-12-16 09:01:20",
+        "ip": "203.0.113.10",
+        "user": "Multiple",
+        "count": 5,
+        "rule": "Repeated failed logins by IP"
+    },
+    {
+        "time": "2026-12-16 09:01:20",
+        "ip": "Multiple",
+        "user": "admin",
+        "count": 5,
+        "rule": "Repeated failed logins by username"
+    }
+]

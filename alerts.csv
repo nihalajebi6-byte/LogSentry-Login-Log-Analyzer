@@ -1,0 +1,3 @@
+time,ip,user,count,rule
+2026-12-16 09:01:20,203.0.113.10,Multiple,5,Repeated failed logins by IP
+2026-12-16 09:01:20,Multiple,admin,5,Repeated failed logins by username

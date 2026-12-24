@@ -1,0 +1,9 @@
+[
+    {
+        "time": "2026-12-10 11:06:20",
+        "ip": "192.168.1.50",
+        "user": "Multiple",
+        "count": 5,
+        "rule": "Repeated failed logins by IP"
+    }
+]

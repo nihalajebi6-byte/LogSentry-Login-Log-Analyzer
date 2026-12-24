@@ -1,0 +1,2 @@
+time,ip,user,count,rule
+2026-12-10 11:06:20,192.168.1.50,Multiple,5,Repeated failed logins by IP
